@@ -2,7 +2,9 @@
 
 A portfolio project exploring how a running plan can use activity history and runner preferences while keeping its recommendations understandable and adjustable.
 
-**Current status:** local-first MVP in development. The product is a planning aid, not a medical device or a substitute for a qualified coach.
+**Live demo:** [fir-running-plan.web.app](https://fir-running-plan.web.app)
+
+**Current status:** deployed MVP in early access. The product is a planning aid, not a medical device or a substitute for a qualified coach.
 
 ## Run locally
 
